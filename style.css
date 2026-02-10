@@ -1,0 +1,156 @@
+/* referencing the nav-bar class */
+.nav-bar {
+  background-color: rgb(252, 252, 252);
+  box-shadow: 0px 0px 5px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  align-items: center;
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  padding: 20px;
+  margin: 10px;
+  justify-content: flex-end;
+}
+.nav-lists {
+  align-items: center;
+  display: flex;
+}
+.nav-item {
+  padding: 0;
+  list-style: none;
+  margin: 0;
+  margin-right: 2rem;
+}
+/* removing text decoration and changing text color for navigation elements */
+.nav-item a {
+  text-decoration: none;
+  color: black;
+  width: 100%;
+  align-items: center;
+}
+/* moving the logo to the left */
+.nav-item:first-child {
+  margin-right: 400px;
+}
+
+/* adding dropdowns */
+.dropdown-content{
+  display: none;
+  background-color: white;
+  border-radius: 10px;
+  padding: 8px;
+  position: absolute;
+
+}
+.dropdown-content a{
+  color: black;
+  text-decoration: none;
+  padding: 10px 16px;
+  display: block;
+}
+.dropdown-content a:hover{
+  background-color: white;
+}
+
+/* adding background image to the hero section*/
+.hero-section {
+  background-image: url("https://refactory.academy/wp-content/uploads/2025/08/Safeguarding-Training-190.jpg");
+  background-size: 1500px;
+  padding: 250px;
+  text-align: center;
+}
+
+/* styling heading1 of the hero section */
+.hero-heading1 {
+  text-align: center;
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+}
+/* styling heading2of the hero section  */
+.hero-heading2 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+/* styling call to action buttons */
+
+.button-links {
+  color: white;
+  text-decoration: none;
+}
+.partner-btn {
+  background-color: #6b2d8f;
+  border-radius: 8px;
+  padding: 15px 30px;
+  border: 0;
+}
+.explore-btn {
+  background-color: #c0ff33;
+  border-radius: 8px;
+  padding: 15px 30px;
+  border: 0;
+}
+.hire-btn {
+  background-color: white;
+  border-radius: 8px;
+  padding: 15px 30px;
+  border: 0;
+}
+/* changing the text color in the hire-btn to purple since it has a white background */
+#hire-btn {
+  color: #663367;
+}
+/* creating columns */
+.column-container {
+  display: flex;
+  height: 500px;
+}
+.column1 {
+  flex: 1;
+  height: 300px;
+  background-color: #f5f5f5;
+  padding: 60px;
+}
+.column2 {
+  flex: 1;
+  height: 300px;
+  background-color: #f5f5f5;
+  background-image: url("https://refactory.academy/wp-content/uploads/2025/08/0G2A8223-2048x1365.jpg");
+  width: 300px;
+  padding: 60px;
+}
+/* ajusting for smaller devices */
+@media (max-width: 400px) {
+  .column-container {
+    flex-direction: column;
+  }
+}
+.h3-heading {
+  color: #6b2d8f;
+  font-size: 32px;
+  font-weight: bold;
+}
+.h5-heading {
+  color: #00bfa5;
+  font-size: 24px;
+}
+.p-heading {
+  line-height: 1.6;
+  color: darkgray;
+}
+.p-heading2{
+  line-height: 1.6;
+  color: darkgray;
+}
+
+.learn-more-btn{
+  background-color: #c0ff33;
+  border-radius: 8px;
+  padding: 15px 30px;
+  border: 0;
+}
+
